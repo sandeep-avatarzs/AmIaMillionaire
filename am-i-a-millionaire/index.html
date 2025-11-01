@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF--8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- SEO Meta Tags -->
+    <title>AM I A MILLIONAIRE - Global Wealth Calculator</title>
+    <meta name="description" content="An interactive web application that allows users to explore their purchasing power across the world. Discover where your wealth makes you a local currency millionaire." />
+    <meta name="keywords" content="millionaire, purchasing power, global wealth, currency converter, finance, travel, economics, net worth calculator" />
+    <meta name="author" content="AVATARZS, LLC" />
+    <link rel="canonical" href="https://am-i-a-millionaire.app" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💰</text></svg>">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://am-i-a-millionaire.app">
+    <meta property="og:title" content="AM I A MILLIONAIRE - Global Wealth Calculator">
+    <meta property="og:description" content="An interactive web application that allows users to explore their purchasing power across the world. Discover where your wealth makes you a local currency millionaire.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1502920514358-195b6b3a4a49?q=80&w=1200&auto=format&fit=crop">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://am-i-a-millionaire.app">
+    <meta property="twitter:title" content="AM I A MILLIONAIRE - Global Wealth Calculator">
+    <meta property="twitter:description" content="An interactive web application that allows users to explore their purchasing power across the world. Discover where your wealth makes you a local currency millionaire.">
+    <meta property="twitter:image" content="https://images.unsplash.com/photo-1502920514358-195b6b3a4a49?q=80&w=1200&auto=format&fit=crop">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+            },
+            keyframes: {
+              fadeIn: {
+                '0%': { opacity: '0', transform: 'translateY(10px)' },
+                '100%': { opacity: '1', transform: 'translateY(0)' },
+              },
+              'pulse-focus': {
+                '0%, 100%': { transform: 'scale(1)', boxShadow: '0 0 0 0 rgba(22, 163, 175, 0.4)' },
+                '50%': { transform: 'scale(1.01)', boxShadow: '0 0 0 12px rgba(22, 163, 175, 0)' },
+              }
+            },
+            animation: {
+              fadeIn: 'fadeIn 0.5s ease-out forwards',
+              'pulse-focus': 'pulse-focus 2s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+            }
+          }
+        }
+      }
+    </script>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react-dom": "https://aistudiocdn.com/react-dom@^19.2.0",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.28.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+{
+  "name": "AM I A MILLIONAIRE",
+  "description": "An interactive web application that allows users to explore their purchasing power across the world based on an entered amount and currency. Discover where your wealth makes you a millionaire or affords luxurious travel.",
+  "requestFramePermissions": []
+}
